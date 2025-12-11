@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="./img/gamepad.png" type="image/x-icon">
+    <title>Loja Gamer Livre</title>
+</head>
+<body>
+    <div class="container">
+        <br>
+        <header class="titulo">
+            <ul id="botoes">
+                <li id="conta"><button id="botao_conta" onclick="drop_conta()" title="Minha conta"><img width="32" src="./img/conta.svg" alt="conta"></button>
+                <div class="dropdown" id="dropdown_conta">
+                    <span>Minha Conta</span>
+                    <hr>
+                    <div>
+                        <p><span>Nome:</span> Fulano de Tal</p>
+                        <p><span>Email:</span> fulanodetal@gmail.com</p>
+                        <p><span>ID:</span> 0123456789</p>
+                    </div>
+                </div></li>
+
+                <li class="search_box"><input type="text" placeholder="Pesquise o produto aqui..."  name="" id="input_produto">
+                </li>
+                
+                <li>
+                    <div class="dropdown notificacoes">
+                        <span>Notificações</span>
+                        <hr>
+                        <div id="p">
+                            <p>Novas ofertas diárias já disponíveis! &#128179;</p>
+                            <p>Faça sua primeira comprar com frete grátis! &#128178;</p>
+                        </div>
+                    </div>
+                    <button onclick="drop_notif()" title="Notificações"><img width="32" src="./img/notificacao.svg" alt="notificações"></button>
+                </li>
+
+                <li><button onclick="drop_car()" title="Meu carrinho"><img width="32" src="./img/carrinho.svg" alt="carrinho"></button>
+                <div class="dropdown carrinho">
+                    <span>Meu carrinho</span>
+                    <hr>
+                    <div>
+                        <p>Você ainda não adicionou nada no seu carrinho &#128546;</p>
+                    </div>
+                </div></li>
+                
+                <li><button onclick="drop_ajuda()" title="Ajuda e Suporte"><img width="32" src="./img/headset.svg" alt="ajuda"></button>
+                <div class="dropdown ajuda">
+                    <span>Ajuda e Suporte</span>
+                    <hr>
+                    <div>
+                        <p><span>Email: </span>suportetecnico@gmail.com &#128231;</p>
+                        <p><span>Telefone: </span>(01) 23456-7890 &#128222;</p>
+                        <p><span>Chat: </span> chataovivo.com.br  &#128172;</p>
+                    </div>
+                </div></li>
+            </ul>
+        </header>
+
+        <br><br>
+
+        <section>
+            <div class="div_input"><input placeholder="Pesquise seu produto aqui..." type="text" name="" id="input_produto"></div>
+
+            <h1>Ofertas do Dia:</h1>
+
+            <div id="ofertas">
+                <div style="margin-left: 20px;" class="oferta">
+                    <img src="img/1.png" alt="">
+                <p>Headset Gamer Sem Fio e Sem Microfone Novo <br> <span class="preco">R$269,90</span></p>
+
+                <button class="comprar">comprar</button>
+                </div>
+
+                <div class="oferta">
+                    <img src="img/2.png" alt="">
+                <p>Controle de Xbox One S Sem fio Seminovo <br> <span class="preco">R$189,90</span></p>
+
+                <button class="comprar">comprar</button>
+                </div>
+
+                <div class="oferta">
+                    <img src="img/6.png" alt="">
+                <p>PC Gamer Completo com micro-ATX e RGB <br> <span class="preco">R$3990,90</span></p>
+
+                <button class="comprar">comprar</button>
+                </div>
+
+                <div class="oferta">
+                    <img src="img/5.png" alt="">
+                <p>PlayStation 5 Fat Com Leitor de Disco Novo <br> <span class="preco">R$3090,90</span></p>
+
+                <button class="comprar">comprar</button>
+                </div>
+
+                <div class="oferta">
+                    <img src="img/3.png" alt="">
+                <p>PlayStation 2 Fat Recondicionado <br> <span class="preco">R$395,90</span></p>
+
+                <button class="comprar">comprar</button>
+                </div>
+
+                <div class="oferta">
+                    <img src="img/4.png" alt="">
+                <p>Controle de Nintendo GameCube Semi-novo <br> <span class="preco">R$229,90</span></p>
+
+                <button class="comprar">comprar</button>
+                </div>
+            </div>
+
+            <button class="rolagem R" onclick="rolarParaDireita()">&rang;</button>
+            <button class="rolagem L" onclick="rolarParaEsquerda()">&lang;</button>
+        </section>
+    </div>
+
+    
+    <script src="./script.js"></script>
+    
+</body>
+</html>

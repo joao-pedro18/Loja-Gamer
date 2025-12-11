@@ -1,0 +1,331 @@
+/* VARIÁVEIS E IMPORTS */
+:root {
+    --transicao: 0.15s;
+}
+
+@font-face {
+    font-family: 'futurista';
+    src: url(./fonts/Audiowide-Regular.ttf) format('truetype');
+}
+
+@font-face {
+    font-family: 'legenda';
+    src: url(./fonts/Iceberg-Regular.ttf) format('truetype');
+}
+
+@font-face {
+    font-family: 'compra';
+    src: url(./fonts/Iceland-Regular.ttf) format('truetype');
+}
+
+
+
+@font-face {
+    font-family: 'kh';
+    src: url(./fonts/Kingdom_Hearts_Font.ttf) format('truetype');
+}
+
+
+
+/* GERAL */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+}
+
+div.container {
+    background-image: url(./img/fundo_controle.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    width: 100%;
+    height: 100vh;
+}
+
+/* CABEÇALHO */
+div.container header.titulo ul {
+    list-style-type: none;
+    margin: 0;
+    display: flex;
+    align-items: center;
+    position: absolute;
+    right: 10px;
+}
+
+div.container header.titulo ul li#conta {
+    display: flex;
+    align-items: center;
+    position: fixed;
+    left: 10px;
+    
+}
+
+div.container header.titulo ul li button {
+    background-color: rgb(29, 29, 29);
+    padding: 8px 12px;
+    border: none;
+    border-radius: 8px;
+    margin: 0 15px 0 15px;
+    box-shadow: 1px 0px 15px #FF2D7A;
+}
+
+div.container header.titulo ul li button:hover {
+    transition: var(--transicao);
+    background-color: rgb(48, 48, 48);
+    box-shadow: 1px 0px 25px #FF2D7A;
+}
+
+
+
+div.container input#input_produto {
+    width: 450px;
+    height: 40px;
+    background-color: rgb(26, 26, 26);
+    padding: 10px 10px 10px 40px;
+    color: white;
+    border: 1px solid #FF2D7A;
+    outline: none;
+    font-size: 15px;
+    background-image: url(./img/lupa.png);
+    background-repeat: no-repeat;
+    background-position: left 10px center;
+    margin-right: 20px;
+}
+
+section div.div_input {
+    display: none;
+}
+
+/* SEÇÃO */
+section h1 {
+    font-size: 60px;
+    color: #00FFE0;
+    text-shadow: 1px 0px 20px #FF2D7A;
+    margin-left: 20px;
+    margin-bottom: 15px;
+    font-family: "futurista", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+section div#ofertas {
+    width: 100%;
+    overflow: hidden;
+    display: flex;
+    scroll-behavior: smooth;
+}
+
+section div#ofertas div.oferta {
+    min-width: 300px;
+    height: 400px;
+    background: linear-gradient(to bottom right, rgb(0, 0, 14), rgb(19, 19, 19));
+    margin: 5px 10px;
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: start;
+    clip-path: polygon(
+        10px 0,  /* topo esquerdo recuado */
+        calc(100% - 15px) 0,
+        100% 15px,
+        100% calc(100% - 0px),
+        calc(100% - 10px) 100%,
+        15px 100%,
+        0 calc(100% - 15px),
+        0 0px
+    );
+    border: 1px solid #FF2D7A;
+    color: white;
+}
+
+section div#ofertas div.oferta p {
+    font-size: 18px;
+    font-family: 'legenda';
+    text-align: center;
+}
+
+section div#ofertas div.oferta  span {
+    font-size: 29px;
+    color: #00FFE0;
+}
+
+section div#ofertas div.oferta button.comprar {
+    background-color: #00FFE0;
+    border: none;
+    font-size: 40px;
+    font-family: 'compra';
+    width: 250px;
+    margin-top: -7px;
+    padding: 5px 18px 8px 18px;
+    clip-path: polygon(
+        10px 0,  /* topo esquerdo recuado */
+        calc(100% - 10px) 0,
+        100% 10px,
+        100% calc(100% - 0px),
+        calc(100% - 10px) 100%,
+        10px 100%,
+        0 calc(100% - 10px),
+        0 0px
+    );
+}
+
+section div#ofertas div.oferta:hover {
+    transition: var(--transicao);
+    background: linear-gradient(to bottom right, rgb(0, 0, 37), rgb(0, 0, 0));
+    border: 1px solid #f8005b;
+}
+
+section div#ofertas div.oferta button:hover {
+    transition: var(--transicao);
+    background-color: #00c2ab;
+}
+
+section button.rolagem {
+    position: fixed;
+    top: 62%;
+    background-color: rgb(0, 0, 14);
+    border: none;
+    border-radius: 10%;
+    padding: 14px 23px;
+    font-size: 20px;
+    color: rgb(211, 211, 211);
+}
+
+section button.R {
+    right: 0;
+    margin-right: 20px;
+}
+
+section button.L {
+    left: 0;
+    margin-left: 20px;
+    display: none;
+}
+
+section button.rolagem:hover {
+    transition: var(--transicao);
+    background-color: rgb(0, 0, 37);
+}
+
+/* MÁXIMO DE 963px */
+@media only screen and (max-width: 963px) {
+    section div#ofertas div.oferta {
+        min-width: 250px;
+        height: 360px;
+    }
+
+    section div#ofertas div.oferta img {
+        width: 100%;
+    }
+
+    section div#ofertas div.oferta button.comprar {
+        max-width: 200px;
+    }
+
+    div.container header.titulo ul li input#input_produto {
+        margin-right: 0;
+        width: 400px;
+        margin-left: 20px;
+    }
+
+    section h1 {
+        font-size: 50px;
+    }
+
+    section button.rolagem {
+        top: 52%;
+    }
+}
+
+/* MÁXIMO DE 773px */
+@media only screen and (max-width: 773px) {
+    section h1 {
+        margin-top: 5px;
+    }
+
+    li.search_box input {
+        display: none;
+    }
+
+    section div.div_input {
+        display: block;
+        width: 100%;
+        height: 90px;
+        display: flex;
+        align-items: center;
+    }
+
+    section div.div_input input#input_produto {
+        width: 90%;
+        margin-top: 20px;
+        margin-left: 30px;
+        height: 50px;
+        font-size: 17px;
+    }
+
+    section button.rolagem {
+        display: none;
+    }
+
+    section div#ofertas {
+        overflow-x: scroll;
+    }
+
+    section h1 {
+        font-size: 40px;
+    }
+
+    div.container header.titulo ul#botoes li div.dropdown {
+        height: 200px;
+    }
+}
+
+/* DROPDOWN */
+div.container header.titulo ul#botoes li div#dropdown_conta {
+    position: relative;
+    top: 65px;
+    left: -15px;
+    height: 175px;
+}
+
+div.container header.titulo ul#botoes li div.notificacoes, div.carrinho, div.ajuda{
+    right: 40px;
+}
+
+div.container header.titulo ul#botoes li div.dropdown {
+    z-index: 5;
+    position: fixed;
+    display: none;
+    height: 180px;
+    width: 400px;
+    margin: 10px;
+    top: 60px;
+    background: linear-gradient(to bottom right, rgb(0, 0, 14), rgb(19, 19, 19));
+    padding: 10px;
+}
+
+div.container header.titulo ul#botoes li div.dropdown p {
+    margin-top: 5px;
+    color: #FF2D7A;
+    font-family: 'compra';
+    font-size: 18px;
+}
+
+div.container header.titulo ul#botoes li div.dropdown span {
+    font-family: 'legenda';
+    color: #00c2ab;
+    font-size: 18px;
+}
+
+
+
+div.container header.titulo ul#botoes li div.dropdown #p p::before {
+    content: "•";
+    position: absolute;
+    left: 2px;
+    color: #00FFE0;
+}

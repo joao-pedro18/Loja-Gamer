@@ -1,0 +1,7 @@
+<?xml version="1.0"?>
+<svg width="16" height="16" xmlns="http://www.w3.org/2000/svg" xmlns:svg="http://www.w3.org/2000/svg" class="bi bi-headset">
+ <g class="layer">
+  <title>Layer 1</title>
+  <path d="m8,1a5,5 0 0 0 -5,5l0,1l1,0a1,1 0 0 1 1,1l0,3a1,1 0 0 1 -1,1l-1,0a1,1 0 0 1 -1,-1l0,-5a6,6 0 1 1 12,0l0,6a2.5,2.5 0 0 1 -2.5,2.5l-2.13,0a1,1 0 0 1 -0.87,0.5l-1,0a1,1 0 1 1 0,-2l1,0a1,1 0 0 1 0.87,0.5l2.13,0a1.5,1.5 0 0 0 1.5,-1.5l-1,0a1,1 0 0 1 -1,-1l0,-3a1,1 0 0 1 1,-1l1,0l0,-1a5,5 0 0 0 -5,-5" fill="#ffffff" id="svg_1"/>
+ </g>
+</svg>
